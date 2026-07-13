@@ -1,0 +1,11 @@
+opencv-python-headless
+pillow
+imagehash
+exifread
+numpy
+scikit-learn
+hdbscan
+open-clip-torch
+torch
+anthropic
+tqdm
